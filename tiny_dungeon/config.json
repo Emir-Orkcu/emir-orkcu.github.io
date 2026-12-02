@@ -1,0 +1,27 @@
+{
+  "update": {
+    "ios": {
+      "min_build": 0,
+      "latest_build": 4,
+      "store_url": "https://apps.apple.com/app/id6818256887"
+    },
+    "android": {
+      "min_build": 0,
+      "latest_build": 4,
+      "store_url": "https://play.google.com/store/apps/details?id=com.tinydungeon.game"
+    },
+    "title": "",
+    "message": ""
+  },
+  "ads": {
+    "interstitial_min_interval_s": 75,
+    "runs_between_interstitials": 2,
+    "floor_clear_interstitial": true,
+    "new_player_grace_runs": 2,
+    "app_open_on_launch": true,
+    "app_open_on_resume": true,
+    "resume_min_background_s": 30,
+    "app_open_cooldown_s": 180,
+    "free_gold_ads_per_day": 3
+  }
+}
